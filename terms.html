@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termini di servizio — Sisu Sync</title>
+  <style>
+    /* Google Sans ospitato insieme alle pagine (licenza OFL, vedi fonts/OFL.txt): nessuna richiesta ai server di Google */
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("fonts/GoogleSans-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Google Sans Text", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+      .lang {
+      float: right;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="lang" href="terms-en.html" hreflang="en" lang="en">English</a>
+      <span class="badge">Sisu Sync</span>
+      <h1>Termini di servizio</h1>
+      <p class="updated">Ultimo aggiornamento: 23 dicembre 2026</p>
+    </header>
+    <section>
+      <h2>1. Accettazione</h2>
+      <p>
+        Usando l'app iOS <strong>Sisu Sync</strong> accetti questi Termini di servizio. Se non li accetti, non usare l'app. Si applicano insieme al <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contratto di licenza con l'utente finale per le applicazioni concesse in licenza</a> di Apple.
+      </p>
+    </section>
+    <section>
+      <h2>2. Cos'è Sisu Sync e avvertenza sulla salute</h2>
+      <p>
+        Sisu Sync è uno strumento gratuito che copia i dati del tuo account Suunto (allenamenti, HRV, SpO2 e VO2 Max) in Apple Salute.
+      </p>
+      <p>
+        <strong>Importante:</strong> Sisu Sync non fornisce consigli medici, diagnosi o cure e non sostituisce il medico. I valori provengono da Suunto e vengono copiati così come sono: possono essere incompleti o inesatti. Per qualsiasi decisione sulla tua salute rivolgiti a un professionista qualificato.
+      </p>
+    </section>
+    <section>
+      <h2>3. Account Suunto e altri servizi</h2>
+      <p>
+        Per usare l'app ti serve un account Suunto. L'uso di Suunto è regolato dai termini e dall'informativa di Suunto, e quello di Apple Salute da quelli di Apple. Sei responsabile di chi ha accesso al tuo dispositivo e ai tuoi account.
+      </p>
+      <p>
+        Sisu Sync è un progetto indipendente: non è prodotta, approvata né sponsorizzata da Suunto o da Apple. Suunto e Apple sono marchi dei rispettivi proprietari. Dati forniti da Suunto.
+      </p>
+      <p>
+        Puoi scollegare l'account in qualsiasi momento da <strong>Impostazioni &rsaquo; Disconnetti</strong>. Cosa succede ai tuoi dati è descritto nell'Informativa sulla privacy.
+      </p>
+    </section>
+    <section>
+      <h2>4. Uso corretto</h2>
+      <p>
+        Puoi usare l'app solo con i tuoi account e con i tuoi dati. Non puoi usarla per scopi illeciti, sovraccaricare il servizio o cercare di aggirarne i limiti. In caso di abuso lo sviluppatore può bloccarne l'accesso.
+      </p>
+    </section>
+    <section>
+      <h2>5. Sincronizzazione e notifiche</h2>
+      <p>
+        Sincronizzazione e notifiche dipendono da Suunto, dalla tua connessione e dalle impostazioni di iOS: permessi, batteria, Risparmio energetico, riavvii. La sincronizzazione in background è pianificata da iOS e può arrivare in ritardo o non partire. Non possiamo garantire che i dati arrivino in Apple Salute in tempo o per intero: controlla direttamente in Suunto ciò che conta.
+      </p>
+    </section>
+    <section>
+      <h2>6. Disponibilità e responsabilità</h2>
+      <p>
+        L'app è fornita gratuitamente e "così com'è". Facciamo il possibile perché funzioni, ma non possiamo garantire un servizio sempre disponibile e privo di errori, né che continui a funzionare se Suunto o Apple cambiano i propri servizi.
+      </p>
+      <p>
+        Nei limiti consentiti dalla legge, lo sviluppatore non risponde dei danni derivanti dall'uso dell'app o dalla sua indisponibilità, compresi dati errati o mancanti in Apple Salute, salvo dolo o colpa grave e fatti salvi i diritti che la legge riconosce sempre ai consumatori.
+      </p>
+    </section>
+    <section>
+      <h2>7. Proprietà intellettuale</h2>
+      <p>
+        Il codice, il design e l'interfaccia di Sisu Sync appartengono allo sviluppatore. I tuoi dati restano tuoi: l'app si limita a copiarli tra i servizi che scegli.
+      </p>
+    </section>
+    <section>
+      <h2>8. Modifiche, legge applicabile e contatti</h2>
+      <p>
+        Questi termini possono essere aggiornati quando l'app cambia; la data dell'ultimo aggiornamento è indicata in cima alla pagina. Si applica la legge italiana. Per i consumatori il foro competente è quello del luogo di residenza o domicilio. In caso di differenze tra la versione italiana e quella inglese prevale quella italiana.
+      </p>
+      <p>
+        Per domande o segnalazioni: <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+    <footer>
+      Sisu Sync &bull; <a href="privacy.html">Informativa sulla privacy</a>
+    </footer>
+  </main>
+</body>
+</html>

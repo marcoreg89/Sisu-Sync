@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla privacy — Sisu Sync</title>
+  <style>
+    /* Google Sans ospitato insieme alle pagine (licenza OFL, vedi fonts/OFL.txt): nessuna richiesta ai server di Google */
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("fonts/GoogleSans-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Google Sans Text", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+      .lang {
+      float: right;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="lang" href="privacy-en.html" hreflang="en" lang="en">English</a>
+      <span class="badge">Sisu Sync</span>
+      <h1>Informativa sulla privacy</h1>
+      <p class="updated">Ultimo aggiornamento: 23 dicembre 2026</p>
+    </header>
+    <section>
+      <h2>1. Titolare del trattamento</h2>
+      <p>
+        Questa informativa spiega come l'app iOS <strong>Sisu Sync</strong>, che copia i tuoi dati Suunto in Apple Salute, tratta i dati personali, in conformità al Regolamento UE 2016/679 (GDPR).
+      </p>
+      <p>
+        Il titolare del trattamento è <strong>Marco Regondi</strong>, sviluppatore dell'app. Per qualsiasi domanda o richiesta sui tuoi dati scrivi a <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+    <section>
+      <h2>2. Quali dati trattiamo</h2>
+      <ul>
+        <li><strong>Autorizzazione Suunto:</strong> quando colleghi il tuo account, Suunto fornisce all'app un token di accesso e uno di aggiornamento. Vengono conservati solo nel Portachiavi di iOS sul tuo iPhone.</li>
+        <li><strong>Dati Suunto:</strong> allenamenti (con percorso, frequenza cardiaca, potenza, velocità e passi, quando disponibili), variabilità della frequenza cardiaca (HRV), saturazione dell'ossigeno nel sangue (SpO2) e VO2 Max, per il periodo che scegli nelle Impostazioni (da 1 a 14 giorni).</li>
+        <li><strong>Apple Salute:</strong> l'app scrive in Apple Salute i dati qui sopra, solo per le categorie che consenti. Legge anche le stesse categorie, per verificare se un elemento è già presente ed evitare i duplicati.</li>
+        <li><strong>Sul tuo dispositivo:</strong> le preferenze dell'app, data ed esito delle ultime sincronizzazioni (la cronologia mostra le ultime 50) e il numero di allenamenti in attesa di essere importati.</li>
+      </ul>
+      <p>
+        Sisu Sync non crea un account proprio: non c'è registrazione e non chiediamo il tuo nome né la tua email.
+      </p>
+    </section>
+    <section>
+      <h2>3. Perché li trattiamo e su quale base giuridica</h2>
+      <p>
+        Usiamo i dati solo per fare ciò che chiedi: portare i dati Suunto in Apple Salute, anche in background se lasci attiva l'opzione. La base giuridica è l'esecuzione del servizio che richiedi (art. 6, par. 1, lett. b GDPR). Trattandosi di dati sulla salute, ci basiamo sul tuo consenso esplicito (art. 9, par. 2, lett. a), che dai collegando l'account Suunto e consentendo l'accesso in Apple Salute. Puoi revocarlo in qualsiasi momento (vedi sezione 8).
+      </p>
+      <ul>
+        <li>Nessuna pubblicità e nessuna profilazione.</li>
+        <li>Nessuna vendita né condivisione dei dati con terzi.</li>
+        <li>Nessuno strumento di analisi o tracciamento.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>4. Chi può vedere i tuoi dati</h2>
+      <p>
+        Solo tu. L'app non ha account né spazi condivisi. I dati che sincronizzi vanno da Suunto al tuo iPhone e in Apple Salute, dove sono protetti dalle impostazioni di iOS e dai permessi che dai alle altre app.
+      </p>
+      <p>
+        Lo sviluppatore non ha accesso ai tuoi dati Suunto né a quelli di Apple Salute.
+      </p>
+    </section>
+    <section>
+      <h2>5. Fornitori di servizi e trasferimenti</h2>
+      <p>
+        Sisu Sync si appoggia a questi fornitori per funzionare:
+      </p>
+      <ul>
+        <li><strong>Suunto</strong>: il servizio che conserva i tuoi dati. Suunto è titolare autonomo e li tratta secondo i propri termini e la propria informativa. Dati forniti da Suunto.</li>
+        <li><strong>Google Firebase</strong> (Google Ireland Ltd. e Google LLC): l'app contatta Suunto attraverso un piccolo servizio su Firebase Cloud Functions, ospitato a Milano. Inoltra a Suunto le tue richieste e il token di accesso e restituisce la risposta; non conserva i tuoi dati sulla salute né i tuoi token. Google tiene dei registri tecnici del servizio (per esempio messaggi di errore e metadati della richiesta, come l'indirizzo di rete), che non contengono i tuoi dati sulla salute. Le credenziali Suunto dell'app (non le tue) sono custodite in Google Secret Manager.</li>
+        <li><strong>Apple</strong>: Apple Salute conserva i dati sul tuo dispositivo, secondo i termini di Apple.</li>
+      </ul>
+      <p>
+        Alcuni di questi fornitori possono trattare dati fuori dall'Unione Europea, per esempio negli Stati Uniti. In quei casi il trasferimento si fonda sulle garanzie previste dal GDPR: le clausole contrattuali tipo approvate dalla Commissione europea e, dove applicabile, il quadro UE-USA per la protezione dei dati (Data Privacy Framework). I dati viaggiano su connessioni cifrate.
+      </p>
+    </section>
+    <section>
+      <h2>6. Dati sul dispositivo e notifiche</h2>
+      <p>
+        I token di accesso sono nel Portachiavi, leggibili solo dall'app. Le notifiche sui nuovi dati sono generate sul dispositivo e non passano da server esterni. La sincronizzazione in background è pianificata da iOS: l'app non controlla quando viene eseguita.
+      </p>
+    </section>
+    <section>
+      <h2>7. Per quanto tempo li conserviamo</h2>
+      <p>
+        Lo sviluppatore non conserva alcun dato su di te. Sul tuo iPhone token, preferenze e cronologia restano finché non scolleghi l'account o elimini l'app.
+      </p>
+      <p>
+        Con <strong>Impostazioni &rsaquo; Disconnetti</strong> l'app elimina i tuoi token dal Portachiavi. Puoi anche revocare l'accesso dell'app dal tuo account Suunto. I dati già scritti in Apple Salute restano lì, sotto il tuo controllo: puoi eliminarli dall'app Salute. I registri tecnici su Firebase sono conservati da Google per un periodo limitato, secondo le sue regole.
+      </p>
+    </section>
+    <section>
+      <h2>8. I tuoi diritti</h2>
+      <p>
+        In qualsiasi momento puoi chiedere di accedere ai tuoi dati, correggerli o cancellarli, limitarne il trattamento od opporti, revocare il consenso o riceverli in formato leggibile (portabilità). Poiché lo sviluppatore non detiene dati su di te, la maggior parte di queste cose puoi farla direttamente: in Suunto, in Apple Salute e nell'app. Per il resto scrivi a <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>. Risponderemo entro un mese.
+      </p>
+      <p>
+        Se ritieni che i tuoi dati non siano trattati in modo lecito, puoi presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) o all'autorità del Paese UE in cui vivi.
+      </p>
+    </section>
+    <section>
+      <h2>9. Età minima</h2>
+      <p>
+        Sisu Sync è destinata a persone di almeno 14 anni. Sotto i 14 anni è consentita solo con il consenso di un genitore o di chi esercita la responsabilità genitoriale.
+      </p>
+    </section>
+    <section>
+      <h2>10. Modifiche</h2>
+      <p>
+        Questa informativa può essere aggiornata quando l'app cambia. La data dell'ultimo aggiornamento è sempre indicata in cima alla pagina. In caso di differenze tra la versione italiana e quella inglese prevale quella italiana.
+      </p>
+    </section>
+    <footer>
+      Sisu Sync &bull; <a href="terms.html">Termini di servizio</a>
+    </footer>
+  </main>
+</body>
+</html>
